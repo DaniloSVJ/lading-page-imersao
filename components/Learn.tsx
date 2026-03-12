@@ -1,7 +1,6 @@
 import { FaCalendarCheck, FaInstagramSquare } from "react-icons/fa";
 import { FaMoneyBillTransfer } from "react-icons/fa6";
-import { FaChartLine } from "react-icons/fa";
-import { MdOutlineMoneyOffCsred } from "react-icons/md";
+
 import { PiScreencastFill } from "react-icons/pi";
 
 import "../styles/landing.css";
